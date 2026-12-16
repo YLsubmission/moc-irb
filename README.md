@@ -6,7 +6,7 @@
 This repository reproduces every numerical result of
 
 > Yang Liu, *Margin of Conservatism Framework for IRB PD, LGD and CCF - Extended with Numerical
-> Example, 2026 revised*, 12 December 2026.
+> Example, 2026 revised*, 12 December 2026. SSRN, doi:[10.2139/ssrn.3258825](https://doi.org/10.2139/ssrn.3258825).
 
 The paper extends the 2019 framework for the margin of conservatism (MoC) under the EBA
 Guidelines on PD estimation, LGD estimation and the treatment of defaulted exposures

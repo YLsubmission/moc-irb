@@ -1,7 +1,7 @@
 # Margin of Conservatism for IRB PD, LGD and CCF: replication code
 
 [![Replication check](https://github.com/YLsubmission/moc-irb/actions/workflows/replicate.yml/badge.svg)](https://github.com/YLsubmission/moc-irb/actions/workflows/replicate.yml)
-<!-- After the first release, add the Zenodo DOI badge here (see the Zenodo record, "DOI badge"). -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25295136.svg)](https://doi.org/10.5281/zenodo.25295136)
 
 This repository reproduces every numerical result of
 

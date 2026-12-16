@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper and this repository."
 title: "Margin of Conservatism for IRB PD, LGD and CCF: replication code"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25295135
 license: Apache-2.0
 repository-code: "https://github.com/YLsubmission/moc-irb"
 authors:

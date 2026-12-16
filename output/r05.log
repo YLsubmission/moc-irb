@@ -1,0 +1,23 @@
+Table: year, M_y, mean best-estimate rCCF
+   1   22  50.5%
+   2   35  37.9%
+   3   41  50.0%
+   4   28  49.2%
+   5   60  50.8%
+   6   73  53.8%
+   7   39  51.1%
+   8   30  51.2%
+   9   26  53.5%
+  10   33  34.3%
+  11   45  56.3%
+  12   38  44.9%
+M = 470, individual sd = 36.24%, sd of year means = 6.51%
+Previous: sigma/sqrt(M) = 1.67%, CCF = 50.89%
+Cohort:        LR 48.63%, SE_Y 1.88%, t = 1.048, eps_c2 1.97%, CCF 50.60%
+Fixed horizon: LR 49.22%, SE_Y 1.82%, eps_c2 1.90%, CCF 51.12%
+Coverage: years, defaults | previous cov, pp | cohort cov, pp | fixed horizon cov, pp
+   7    40 | 73% 2.14 | 84% 3.56 | 84% 3.55
+  12    40 | 73% 1.64 | 84% 2.65 | 84% 2.65
+  15    40 | 74% 1.47 | 84% 2.36 | 84% 2.36
+  15   200 | 63% 0.66 | 84% 1.95 | 84% 1.95
+  15  1000 | 57% 0.30 | 84% 1.86 | 84% 1.86

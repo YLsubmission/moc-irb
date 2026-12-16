@@ -1,0 +1,39 @@
+Y= 7 rho=8% none                 eps_c2=   0.0 bp  coverage=44.7%  X=0.312%
+Y= 7 rho=8% previous             eps_c2=   8.3 bp  coverage=56.0%  X=0.210%
+Y= 7 rho=8% SE_Y                 eps_c2=  26.6 bp  coverage=71.7%  X=0.133%
+Y= 7 rho=8% t x SE_Y             eps_c2=  29.0 bp  coverage=73.5%  X=0.124%
+Y= 7 rho=8% k x SE_Y (k=1.62)    eps_c2=  43.1 bp  coverage=81.7%  X=0.085%
+Y= 7 rho=12% none                 eps_c2=   0.0 bp  coverage=43.0%  X=0.326%
+Y= 7 rho=12% previous             eps_c2=   8.3 bp  coverage=52.0%  X=0.231%
+Y= 7 rho=12% SE_Y                 eps_c2=  32.4 bp  coverage=68.6%  X=0.145%
+Y= 7 rho=12% t x SE_Y             eps_c2=  35.3 bp  coverage=70.3%  X=0.137%
+Y= 7 rho=12% k x SE_Y (k=1.74)    eps_c2=  56.3 bp  coverage=79.8%  X=0.090%
+Y= 7 rho=24% none                 eps_c2=   0.0 bp  coverage=38.8%  X=0.431%
+Y= 7 rho=24% previous             eps_c2=   8.0 bp  coverage=44.3%  X=0.327%
+Y= 7 rho=24% SE_Y                 eps_c2=  46.1 bp  coverage=60.8%  X=0.220%
+Y= 7 rho=24% t x SE_Y             eps_c2=  50.2 bp  coverage=62.2%  X=0.208%
+Y= 7 rho=24% k x SE_Y (k=2.93)    eps_c2= 134.9 bp  coverage=81.3%  X=0.089%
+Y=15 rho=8% none                 eps_c2=   0.0 bp  coverage=46.0%  X=0.190%
+Y=15 rho=8% previous             eps_c2=   5.7 bp  coverage=57.3%  X=0.144%
+Y=15 rho=8% SE_Y                 eps_c2=  19.2 bp  coverage=75.7%  X=0.090%
+Y=15 rho=8% t x SE_Y             eps_c2=  19.9 bp  coverage=76.5%  X=0.088%
+Y=15 rho=8% k x SE_Y (k=1.05)    eps_c2=  20.1 bp  coverage=76.8%  X=0.087%
+Y=15 rho=12% none                 eps_c2=   0.0 bp  coverage=44.8%  X=0.190%
+Y=15 rho=12% previous             eps_c2=   5.7 bp  coverage=53.8%  X=0.150%
+Y=15 rho=12% SE_Y                 eps_c2=  23.7 bp  coverage=73.3%  X=0.093%
+Y=15 rho=12% t x SE_Y             eps_c2=  24.6 bp  coverage=74.1%  X=0.091%
+Y=15 rho=12% k x SE_Y (k=1.0)     eps_c2=  23.7 bp  coverage=73.3%  X=0.093%
+Y=15 rho=24% none                 eps_c2=   0.0 bp  coverage=41.8%  X=0.221%
+Y=15 rho=24% previous             eps_c2=   5.6 bp  coverage=47.3%  X=0.185%
+Y=15 rho=24% SE_Y                 eps_c2=  35.3 bp  coverage=67.0%  X=0.116%
+Y=15 rho=24% t x SE_Y             eps_c2=  36.6 bp  coverage=67.7%  X=0.114%
+Y=15 rho=24% k x SE_Y (k=1.37)    eps_c2=  48.4 bp  coverage=73.3%  X=0.095%
+Dependence on portfolio size, Y = 15, rho = 12%
+  N=   250 previous  eps_c2= 15.1 bp  coverage=64.0%  X=0.180%
+  N=   250 SE_Y      eps_c2= 27.3 bp  coverage=74.1%  X=0.143%
+  N=  1000 previous  eps_c2=  7.6 bp  coverage=57.0%  X=0.150%
+  N=  1000 SE_Y      eps_c2= 24.2 bp  coverage=73.4%  X=0.099%
+  N=  5000 previous  eps_c2=  3.4 bp  coverage=50.4%  X=0.155%
+  N=  5000 SE_Y      eps_c2= 23.3 bp  coverage=73.2%  X=0.089%
+  N= 20000 previous  eps_c2=  1.7 bp  coverage=47.6%  X=0.162%
+  N= 20000 SE_Y      eps_c2= 23.1 bp  coverage=73.1%  X=0.088%

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Margin of Conservatism for IRB PD, LGD and CCF: replication code"
+type: software
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/YLsubmission/moc-irb"
+authors:
+  - family-names: Liu
+    given-names: Yang
+keywords:
+  - credit risk
+  - IRB
+  - margin of conservatism
+  - PD
+  - LGD
+  - CCF
+preferred-citation:
+  type: article
+  title: "Margin of Conservatism Framework for IRB PD, LGD and CCF - Extended with Numerical Example, 2026 revised"
+  authors:
+    - family-names: Liu
+      given-names: Yang
+  year: 2026
+  month: 12

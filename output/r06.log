@@ -1,0 +1,18 @@
+
+PD: mean margins relative to true value: MoC_AB=5.1%, eps_c2=26.8%, previous eps_c2=6.3%
+  no adjustment, no MoC                coverage=28.1%  mean final/true - 1 = -12.1%
+  adjusted, eps_c2 only                coverage=73.1%  mean final/true - 1 = +27.0%
+  adjusted, eps_c2 + MoC_AB            coverage=77.1%  mean final/true - 1 = +32.1%
+  adjusted, previous eps_c2 + MoC_AB   coverage=59.9%  mean final/true - 1 = +11.6%
+
+LGD: mean margins relative to true value: MoC_AB=4.8%, eps_c2=6.7%, previous eps_c2=2.8%
+  no adjustment, no MoC                coverage= 6.2%  mean final/true - 1 = -9.1%
+  adjusted, eps_c2 only                coverage=81.5%  mean final/true - 1 = +6.7%
+  adjusted, eps_c2 + MoC_AB            coverage=92.2%  mean final/true - 1 = +11.6%
+  adjusted, previous eps_c2 + MoC_AB   coverage=83.1%  mean final/true - 1 = +7.7%
+
+CCF: mean margins relative to true value: MoC_AB=5.0%, eps_c2=5.2%, previous eps_c2=2.9%
+  no adjustment, no MoC                coverage= 0.9%  mean final/true - 1 = -10.6%
+  adjusted, eps_c2 only                coverage=80.3%  mean final/true - 1 = +5.3%
+  adjusted, eps_c2 + MoC_AB            coverage=93.7%  mean final/true - 1 = +10.2%
+  adjusted, previous eps_c2 + MoC_AB   coverage=88.6%  mean final/true - 1 = +8.0%

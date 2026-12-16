@@ -1,0 +1,8 @@
+PD = 0.892%, Y = 7, regulatory rho = 19.7%
+Previous versions (pooled binomial): 8.4 bp
+Scherer et al., fixed timeframe: 1 SE 8.7 bp, two-sided 95% 17.0 bp
+This edition, SE_Y: 24.8 bp
+Roesch, t x SE_Y: 84.1% 27.1 bp, 90% 35.8 bp
+Scherer et al., random timeframe: 1 SE 53.4 bp, 95% 104.7 bp
+Wosnitza, fixed point: 84.1% 78.8 bp, 90% 112.9 bp
+Calibrated multiplier k = 2.93: 72.8 bp

@@ -1,0 +1,28 @@
+Table: year, defaults M_y, mean best-estimate rLGD, sum of deviations
+   1    38  24.7%   -3.90
+   2    52  37.0%    1.06
+   3    61  24.2%   -6.59
+   4    95  45.0%    9.51
+   5   120  43.0%    9.60
+   6    74  27.9%   -5.21
+   7    48  30.2%   -2.28
+   8    40  32.8%   -0.87
+   9    35  25.7%   -3.25
+  10    44  44.3%    4.09
+  11    58  43.7%    5.08
+  12    83  33.3%   -1.37
+  13    66  30.7%   -2.83
+  14    50  30.2%   -2.40
+  15    41  33.4%   -0.65
+  M = 905, LGD_LR = 34.97%, individual sd = 29.86%, sum of squared year sums = 344.6
+Before: sigma/sqrt(M) = 0.99%, LGD = 35.96%
+After:  SE_Y = 2.12%, LGD = 37.09%; ratio 2.1; relative add-on 6.1% vs 2.8%
+  Student-t: beta 84.1%: t = 1.037, eps_c2 = 2.20%; beta 90%: t = 1.345, eps_c2 = 2.86%
+Coverage: years, defaults a year | previous coverage, eps_c2 pp | corrected coverage, eps_c2 pp
+   7    50 | 68% 1.62 | 84% 3.57
+  15    20 | 74% 1.73 | 83% 2.73
+  15    50 | 68% 1.11 | 84% 2.38
+  15   200 | 60% 0.56 | 84% 2.18
+  15  1000 | 55% 0.25 | 84% 2.11
+  30    50 | 68% 0.79 | 84% 1.67
+  15    50 uneven | 66% 1.04 | 82% 2.52

@@ -14,6 +14,21 @@ Guidelines on PD estimation, LGD estimation and the treatment of defaulted expos
 error of the long-run average over years, SE_Y = s / sqrt(Y), rather than across obligors. The
 code here is the code listed in Appendix E of the paper.
 
+## Related materials
+
+- **Regulatory Mapping Report** (free, CC BY-NC-ND 4.0): maps the framework paragraph by
+  paragraph to EBA/GL/2017/16, the EBA draft Guidelines on CCF estimation, the ECB guide to
+  internal models, PRA SS4/24 and Basel CRE36, and states what the framework does not cover.
+  SSRN: (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7838639).
+- **Library edition** (paid): the paper with `moc`, a Python library that implements the
+  framework for an institution's own PD, LGD and CCF models, with a self-assessment workbook
+  and documentation templates:
+  https://yangliuqfin.gumroad.com/l/moc-library-edition
+
+The library is separate from this repository. This repository remains the free replication
+code of the paper under the Apache 2.0 licence.
+
+
 ## Disclaimer
 
 This code illustrates and reproduces the results of the paper. It is provided "as is", without
